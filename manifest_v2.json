@@ -43,49 +43,49 @@
   ],
   "downloads": {
     "xmrw6": {
-      "version": "3.4.17",
+      "version": "3.4.18",
       "file_name": "downloads/太空狼人杀-Redmi-Watch-6-激活版.bin",
-      "versionCode": 197649
+      "versionCode": 197650
     },
     "xmb10": {
-      "version": "3.4.17",
+      "version": "3.4.18",
       "file_name": "downloads/太空狼人杀-小米手环10-激活版.bin",
-      "versionCode": 197649
+      "versionCode": 197650
     },
     "xmb10nfc": {
-      "version": "3.4.17",
+      "version": "3.4.18",
       "file_name": "downloads/太空狼人杀-小米手环10-激活版.bin",
-      "versionCode": 197649
+      "versionCode": 197650
     },
     "xmb10p": {
-      "version": "3.4.17",
+      "version": "3.4.18",
       "file_name": "downloads/太空狼人杀-小米手环10Pro-激活版.bin",
-      "versionCode": 197649
+      "versionCode": 197650
     },
     "xmb11": {
-      "version": "3.4.17",
+      "version": "3.4.18",
       "file_name": "downloads/太空狼人杀-小米手环11-激活版.bin",
-      "versionCode": 197649
+      "versionCode": 197650
     },
     "xmb11nfc": {
-      "version": "3.4.17",
+      "version": "3.4.18",
       "file_name": "downloads/太空狼人杀-小米手环11-激活版.bin",
-      "versionCode": 197649
+      "versionCode": 197650
     },
     "xmb9": {
-      "version": "3.4.17",
+      "version": "3.4.18",
       "file_name": "downloads/太空狼人杀-小米手环9-激活版.bin",
-      "versionCode": 197649
+      "versionCode": 197650
     },
     "xmb9p": {
-      "version": "3.4.17",
+      "version": "3.4.18",
       "file_name": "downloads/太空狼人杀-小米手环9Pro-激活版.bin",
-      "versionCode": 197649
+      "versionCode": 197650
     }
   },
   "ext": {
     "forceUpdate": {
-      "version": "3.4.17",
+      "version": "3.4.18",
       "strategy": "prompt",
       "reason": "重要更新：\n1.修复红米watch6重启问题；\n2.修复环10无法联机问题；\n其他更新内容：\n1.修复对局ai行为和内鬼分配等的重复的问题；\n2.联机人数设定改为不足时ai补位；\n3.优化视野阴影刷新速度；"
     },
