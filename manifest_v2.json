@@ -36,54 +36,59 @@
       "icon": "globe"
     },
     {
-      "title": "购买",
+      "title": "前往购买",
       "url": "https://afdian.com/item/1e358faef87d11f196b9525400c8052f",
       "icon": "arrow-line-up-right"
     }
   ],
   "downloads": {
     "xmrw6": {
-      "version": "3.4.12",
-      "file_name": "downloads/太空狼人杀-Redmi-Watch-6.bin",
-      "versionCode": 197644
+      "version": "3.4.17",
+      "file_name": "downloads/太空狼人杀-Redmi-Watch-6-激活版.bin",
+      "versionCode": 197649
     },
     "xmb10": {
-      "version": "3.4.12",
-      "file_name": "downloads/太空狼人杀-小米手环10.bin",
-      "versionCode": 197644
+      "version": "3.4.17",
+      "file_name": "downloads/太空狼人杀-小米手环10-激活版.bin",
+      "versionCode": 197649
     },
     "xmb10nfc": {
-      "version": "3.4.12",
-      "file_name": "downloads/太空狼人杀-小米手环10.bin",
-      "versionCode": 197644
+      "version": "3.4.17",
+      "file_name": "downloads/太空狼人杀-小米手环10-激活版.bin",
+      "versionCode": 197649
     },
     "xmb10p": {
-      "version": "3.4.12",
-      "file_name": "downloads/太空狼人杀-小米手环10Pro.bin",
-      "versionCode": 197644
+      "version": "3.4.17",
+      "file_name": "downloads/太空狼人杀-小米手环10Pro-激活版.bin",
+      "versionCode": 197649
     },
     "xmb11": {
-      "version": "3.4.12",
-      "file_name": "downloads/太空狼人杀-小米手环11.bin",
-      "versionCode": 197644
+      "version": "3.4.17",
+      "file_name": "downloads/太空狼人杀-小米手环11-激活版.bin",
+      "versionCode": 197649
     },
     "xmb11nfc": {
-      "version": "3.4.12",
-      "file_name": "downloads/太空狼人杀-小米手环11.bin",
-      "versionCode": 197644
+      "version": "3.4.17",
+      "file_name": "downloads/太空狼人杀-小米手环11-激活版.bin",
+      "versionCode": 197649
     },
     "xmb9": {
-      "version": "3.4.12",
-      "file_name": "downloads/太空狼人杀-小米手环9.bin",
-      "versionCode": 197644
+      "version": "3.4.17",
+      "file_name": "downloads/太空狼人杀-小米手环9-激活版.bin",
+      "versionCode": 197649
     },
     "xmb9p": {
-      "version": "3.4.12",
-      "file_name": "downloads/太空狼人杀-小米手环9Pro.bin",
-      "versionCode": 197644
+      "version": "3.4.17",
+      "file_name": "downloads/太空狼人杀-小米手环9Pro-激活版.bin",
+      "versionCode": 197649
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "3.4.17",
+      "strategy": "prompt",
+      "reason": "重要更新：\n1.修复红米watch6重启问题；\n2.修复环10无法联机问题；\n其他更新内容：\n1.修复对局ai行为和内鬼分配等的重复的问题；\n2.联机人数设定改为不足时ai补位；\n3.优化视野阴影刷新速度；"
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
