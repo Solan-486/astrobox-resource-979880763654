@@ -3,7 +3,7 @@
     "id": "979880763654",
     "restype": "watchface",
     "name": "太空狼人杀",
-    "description": "设备 | 支持固件\n小米手环 9 | 3.1.35、3.1.32\n小米手环 9 Pro | 3.1.190\n小米手环 10 | 3.1.33、3.1.28\n小米手环 10 Pro | 3.101.043\n小米手环 11 | 4.100.179、4.100.188（陶瓷版）\nRedmi Watch 6 | 3.100.043\n\n一场发生在太空飞船上的合作与背叛！在 4～10 名玩家中，隐藏着 1～2 名内鬼。船员需要完成任务、排除故障并找出内鬼，而内鬼则要伪装身份，暗中破坏飞船。\n👨‍🚀 船员阵营\n- 完成刷卡、修复配线、清除小行星等 19 种任务。\n- 通过监控摄像头和管理室地图观察其他玩家。\n- 及时维修反应堆、氧气、电力和通讯系统。\n- 完成全队任务或放逐所有内鬼即可获胜。\n- 被淘汰后化身幽灵，仍可继续完成任务。\n🔪 内鬼阵营\n- 假装执行任务，隐藏真实身份。\n- 寻找落单的船员，伺机出手。\n- 利用通风管快速转移，关闭舱门制造混乱。\n- 破坏飞船系统，干扰船员行动。\n- 存活内鬼人数达到或超过船员人数，或关键系统维修超时，即可获胜。\n🗳️ 会议与投票\n发现尸体后可以报告，也可以前往食堂召开紧急会议。玩家可通过快捷发言报告位置、提出怀疑或为他人作证，并通过投票放逐可疑玩家。平票或弃票数不低于最高得票数时，无人被放逐。\n🎮 游戏模式\n- 离线单人：与 AI 玩家同场竞技，体验完整的推理对局。\n- 蓝牙联机：支持附近设备创建和加入房间，至少两台设备即可开局，人数不足时由 AI 补位。跨设备无线互通仍待真机验证。\n- 自定义对局：自由调整玩家人数、内鬼数量、击杀冷却、讨论时间及投票时间等参数。",
+    "description": "设备 | 支持固件\n小米手环 9 | 3.1.35、3.1.32\n小米手环 9 Pro | 3.1.190\n小米手环 10 | 3.1.33、3.1.28\n小米手环 10 Pro | 3.101.043\n小米手环 11 | 4.100.179、4.100.188\nRedmi Watch 6 | 3.100.043\n\n一场发生在太空飞船上的合作与背叛！在 4～10 名玩家中，隐藏着 1～2 名内鬼。船员需要完成任务、排除故障并找出内鬼，而内鬼则要伪装身份，暗中破坏飞船。\n船员阵营\n- 完成刷卡、修复配线、清除小行星等 19 种任务。\n- 通过监控摄像头和管理室地图观察其他玩家。\n- 及时维修反应堆、氧气、电力和通讯系统。\n- 完成全队任务或放逐所有内鬼即可获胜。\n- 被淘汰后化身幽灵，仍可继续完成任务。\n内鬼阵营\n- 假装执行任务，隐藏真实身份。\n- 寻找落单的船员，伺机出手。\n- 利用通风管快速转移，关闭舱门制造混乱。\n- 破坏飞船系统，干扰船员行动。\n- 存活内鬼人数达到或超过船员人数，或关键系统维修超时，即可获胜。\n会议与投票\n发现尸体后可以报告，也可以前往食堂召开紧急会议。玩家可通过快捷发言报告位置、提出怀疑或为他人作证，并通过投票放逐可疑玩家。平票或弃票数不低于最高得票数时，无人被放逐。\n游戏模式\n- 离线单人：与 AI 玩家同场竞技，体验完整的推理对局。\n- 蓝牙联机：支持附近设备创建和加入房间，至少两台设备即可开局，人数不足时由 AI 补位。跨设备无线互通仍待真机验证。\n- 自定义对局：自由调整玩家人数、内鬼数量、击杀冷却、讨论时间及投票时间等参数。",
     "preview": [
       "media/01-封面.jpg",
       "media/02-探索飞船.webp",
@@ -43,52 +43,47 @@
   ],
   "downloads": {
     "xmrw6": {
-      "version": "3.4.18",
-      "file_name": "downloads/太空狼人杀-Redmi-Watch-6-激活版.bin",
-      "versionCode": 197650
+      "version": "3.5.0",
+      "file_name": "downloads/among-us-offline-redmiwatch6-激活版.bin",
+      "versionCode": 197888
     },
     "xmb10": {
-      "version": "3.4.18",
-      "file_name": "downloads/太空狼人杀-小米手环10-激活版.bin",
-      "versionCode": 197650
+      "version": "3.5.0",
+      "file_name": "downloads/among-us-offline-band10-激活版.bin",
+      "versionCode": 197888
     },
     "xmb10nfc": {
-      "version": "3.4.18",
-      "file_name": "downloads/太空狼人杀-小米手环10-激活版.bin",
-      "versionCode": 197650
+      "version": "3.5.0",
+      "file_name": "downloads/among-us-offline-band10-激活版.bin",
+      "versionCode": 197888
     },
     "xmb10p": {
-      "version": "3.4.18",
-      "file_name": "downloads/太空狼人杀-小米手环10Pro-激活版.bin",
-      "versionCode": 197650
+      "version": "3.5.0",
+      "file_name": "downloads/among-us-offline-band10pro-激活版.bin",
+      "versionCode": 197888
     },
     "xmb11": {
-      "version": "3.4.18",
-      "file_name": "downloads/太空狼人杀-小米手环11-激活版.bin",
-      "versionCode": 197650
+      "version": "3.5.0",
+      "file_name": "downloads/among-us-offline-band11-激活版.bin",
+      "versionCode": 197888
     },
     "xmb11nfc": {
-      "version": "3.4.18",
-      "file_name": "downloads/太空狼人杀-小米手环11-激活版.bin",
-      "versionCode": 197650
+      "version": "3.5.0",
+      "file_name": "downloads/among-us-offline-band11-激活版.bin",
+      "versionCode": 197888
     },
     "xmb9": {
-      "version": "3.4.18",
-      "file_name": "downloads/太空狼人杀-小米手环9-激活版.bin",
-      "versionCode": 197650
+      "version": "3.5.0",
+      "file_name": "downloads/among-us-offline-band9-激活版.bin",
+      "versionCode": 197888
     },
     "xmb9p": {
-      "version": "3.4.18",
-      "file_name": "downloads/太空狼人杀-小米手环9Pro-激活版.bin",
-      "versionCode": 197650
+      "version": "3.5.0",
+      "file_name": "downloads/among-us-offline-band9pro-激活版.bin",
+      "versionCode": 197888
     }
   },
   "ext": {
-    "forceUpdate": {
-      "version": "3.4.18",
-      "strategy": "prompt",
-      "reason": "重要更新：\n1.修复红米watch6重启问题；\n2.修复环10无法联机问题；\n其他更新内容：\n1.修复对局ai行为和内鬼分配等的重复的问题；\n2.联机人数设定改为不足时ai补位；\n3.优化视野阴影刷新速度；"
-    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
